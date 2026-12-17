@@ -34,7 +34,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: pypa/cibuildwheel@v4.3.5
+      - uses: pypa/cibuildwheel@v4.4.0
         env:
           CIBW_TEST_EXTRAS: test
           CIBW_TEST_SOURCES: tests/
